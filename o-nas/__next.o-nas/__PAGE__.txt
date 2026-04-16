@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[80558,["/propozice-vacutec/_next/static/chunks/10ht_gooig2lu.js","/propozice-vacutec/_next/static/chunks/0zr~.544_831u.js"],"ClientPageRoot"]
+3:I[76187,["/propozice-vacutec/_next/static/chunks/10ht_gooig2lu.js","/propozice-vacutec/_next/static/chunks/0zr~.544_831u.js","/propozice-vacutec/_next/static/chunks/0kklx7uv20.j..js","/propozice-vacutec/_next/static/chunks/0hewh8.ua4r1m.js"],"default"]
+6:I[50794,["/propozice-vacutec/_next/static/chunks/10ht_gooig2lu.js","/propozice-vacutec/_next/static/chunks/0zr~.544_831u.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/propozice-vacutec/_next/static/chunks/0kklx7uv20.j..js","async":true}],["$","script","script-1",{"src":"/propozice-vacutec/_next/static/chunks/0hewh8.ua4r1m.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"09sh6jVKBqomYC3xSpFKD"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
